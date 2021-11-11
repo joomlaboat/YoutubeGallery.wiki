@@ -67,9 +67,9 @@ Create the video list and theme, open "Module Manager" click "New", select Youtu
 Create the video list and theme, create an article and place a special code there:
 
 Syntax:
-{youtubegallery=Video List Name,Theme Name,|Itemid|}
+`{youtubegallery=Video List Name,Theme Name,|Itemid|}`
 or
-{youtubegalleryid=Video List Id,Theme Id,|Itemid|,|Mobile Theme ID|}
+`{youtubegalleryid=Video List Id,Theme Id,|Itemid|,|Mobile Theme ID|}`
 
 Itemid - very optional. It is ID of a Menu Item where to open the video (if "rel" option not set and "Switch Video As" is not set to "Update Player")
 
