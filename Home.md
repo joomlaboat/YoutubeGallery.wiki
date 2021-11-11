@@ -8,8 +8,10 @@ All you need is to create a Video List , add list of video links or a links to p
 
 # Key benefits
 
-*Supports many Video Sources: Youtube, Vimeo, Break.com, Own3d.tv, UStream, Dailymotion, Present.me, College Humor, SoundCloud and local .FLV files;
-*Supports Youtube Playlist, Youtube User Uploads, Youtube User Favorites, Youtube Standard Feeds;
+* Supports many Video Sources: Youtube, Vimeo, Break.com, Own3d.tv, UStream, Dailymotion, Present.me, College Humor, SoundCloud and local .FLV files;
+* Supports Youtube Playlist, Youtube User Uploads, Youtube User Favorites, Youtube Standard Feeds;
+
+
 *     Supports Youtube Search;
 *     Supports Youtube Show;
 *     Supports Vimeo Channel, Vimeo Album, Vimeo User Uploads;
