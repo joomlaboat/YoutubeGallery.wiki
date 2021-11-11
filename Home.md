@@ -8,34 +8,32 @@ All you need is to create a Video List , add list of video links or a links to p
 
 # Key benefits
 
-* Supports many Video Sources: Youtube, Vimeo, Break.com, Own3d.tv, UStream, Dailymotion, Present.me, College Humor, SoundCloud and local .FLV files;
+* Supports many Video Sources: Youtube, Vimeo, UStream, Dailymotion and SoundCloud;
 * Supports Youtube Playlist, Youtube User Uploads, Youtube User Favorites, Youtube Standard Feeds;
-
-
-*     Supports Youtube Search;
-*     Supports Youtube Show;
-*     Supports Vimeo Channel, Vimeo Album, Vimeo User Uploads;
-*     Supports Dailymotion Playlist;
-*     Youtube Gallery comes as Component, Youtube Gallery Module and Youtube Gallery Plugin;
-*     You can mix videos from different sources and mix playlists with individual videos;
-*     It will update videos from Youtube (and others) playlist or channels automatically;
-*     It can manage large video collections;
-*     Create categories of Video Lists and mix them to form special lists etc;
-*     Fetch latest videos from Youtube or Vimeo channel;
-*     Get as maximum as possible information about the video including likes, views etc;
-*     Downloadable free Themes;
-*     Custom Layouts to satisfy any design;
-*     Conditional tags in Custom Layout (If - End if);
-*     Theme Import and Export (Pro Version) functionality (to share/distribute your art work);
-*     Pagination;
-*     Youtube Logo Cover;
-*     Glass cover (to prevent click on video and go to Youtube);
-*     Youtube Gallery has "Responsive" feature/option;
-*     Facebook head tags preparation;
-*     SEF links to videos (convert video title to the link);
-*     Switch Video without Page reload or as new page;
-*     Youtube Player settings: Autoplay, Repeat (loop), Allow Playlist, Fullscreen, Related Videos, Show Info, Controls, Mute Player, Initial Volume, Border, Primary Border Color, Secondary Border Color (most of these settings are applicable to other players as well);
-*     Youtube Parameters (you may pass parameters like hd=1 directly to player).
+* Supports Youtube Search;
+* Supports Youtube Show;
+* Supports Vimeo Channel, Vimeo Album, Vimeo User Uploads;
+* Supports Dailymotion Playlist;
+* Youtube Gallery comes as package that include a component, a module and a plugin;
+* You can mix videos from different sources and mix playlists with individual videos;
+* It will update videos from Youtube (and others) playlist or channels automatically;
+* It can manage large video collections;
+* Create categories of Video Lists and mix them to form special lists etc;
+* Fetch latest videos from Youtube or Vimeo channel;
+* Get as maximum as possible information about the video including likes, views etc;
+* Downloadable free Themes;
+* Custom Layouts to satisfy any design;
+* Conditional tags in Custom Layout (If - End if);
+* Theme Import and Export (Pro Version) functionality (to share/distribute your art work);
+* Pagination;
+* Youtube Logo Cover;
+* Glass cover (to prevent click on video and go to Youtube);
+* Youtube Gallery has "Responsive" feature/option;
+* Facebook head tags preparation;
+* SEF links to videos (convert video title to the link);
+* Switch Video without Page reload or as new page;
+* Youtube Player settings: Autoplay, Repeat (loop), Allow Playlist, Fullscreen, Related Videos, Show Info, Controls, Mute Player, Initial Volume, Border, Primary Border Color, Secondary Border Color (most of these settings are applicable to other players as well);
+* Youtube Parameters (you may pass parameters like hd=1 directly to player).
 
 # Installation
 
@@ -48,7 +46,7 @@ To install - open your site administration back-end, click on "Extensions","Mana
 
 # Setup
 
-Create Video List and create or import Theme - go to "Components"->"YoutubeGallery" ... More Here
+Create Video List and create or import Theme - go to "Components"->"YoutubeGallery"
 
 ![](https://joomlaboat.com/oxfordsms/images/youtube/youtubegallery-create_videolist_and_theme.png)
 
@@ -56,7 +54,7 @@ Group your videos in categories, adjust the layout with many options, cover the 
 
 Enable Cache to increase page load speed.
 
-# Use it as Component (menu Item)
+# Use it as a Component (menu Item)
 
 Create the Video List and Theme, open Menu, click on "new" icon to add new menu item, select "Youtube Gallery" menu item type and select already created video list and theme.
 
@@ -64,7 +62,7 @@ Create the Video List and Theme, open Menu, click on "new" icon to add new menu 
 
 Create the video list and theme, open "Module Manager" click "New", select Youtube Gallery type. Enter the name of the module, select desirable position and select already created video list and theme.
 
-# Use it as A Plugin
+# Use it as a Plugin
 
 Create the video list and theme, create an article and place a special code there:
 
