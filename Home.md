@@ -8,8 +8,8 @@ All you need is to create a Video List , add list of video links or a links to p
 
 # Key benefits
 
-*     Supports many Video Sources: Youtube, Vimeo, Break.com, Own3d.tv, UStream, Dailymotion, Present.me, College Humor, SoundCloud and local .FLV files;
-*     Supports Youtube Playlist, Youtube User Uploads, Youtube User Favorites, Youtube Standard Feeds;
+*Supports many Video Sources: Youtube, Vimeo, Break.com, Own3d.tv, UStream, Dailymotion, Present.me, College Humor, SoundCloud and local .FLV files;
+*Supports Youtube Playlist, Youtube User Uploads, Youtube User Favorites, Youtube Standard Feeds;
 *     Supports Youtube Search;
 *     Supports Youtube Show;
 *     Supports Vimeo Channel, Vimeo Album, Vimeo User Uploads;
@@ -62,7 +62,7 @@ Create the Video List and Theme, open Menu, click on "new" icon to add new menu 
 
 Create the video list and theme, open "Module Manager" click "New", select Youtube Gallery type. Enter the name of the module, select desirable position and select already created video list and theme.
 
-# Use it as A PLUGIN
+# Use it as A Plugin
 
 Create the video list and theme, create an article and place a special code there:
 
