@@ -1,5 +1,3 @@
-# Youtube Gallery - Documentation
-
 ![](https://joomlaboat.com/oxfordsms/images/youtube/youtubegallery.png)
 
 Youtube Gallery is a video media management solution for Joomla! The component that shows a video gallery - catalog of selected videos on your Joomla website.
